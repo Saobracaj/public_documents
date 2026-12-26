@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**The "Saobraćaj" app** is a trainer for the theory part of the driving licence exam in the Republic of Serbia (a mobile app for Android and iOS and a web version at <https://saobracaj.gleb.at>; hereinafter the **App** or the **Service**).
+**The "Saobraćaj" app** is a trainer for the theory part of the driving licence exam in the Republic of Serbia (a mobile app for Android and iOS and a web version at <https://saobracaj.app> and <https://saobracaj.gleb.at>; hereinafter the **App** or the **Service**).
 
 This Privacy Policy explains which personal data we collect, why we process it, whom we entrust it to, how long we keep it and what rights you have. It is drawn up in accordance with the **Serbian Personal Data Protection Act** (Zakon o zaštiti podataka o ličnosti, "Službeni glasnik RS", No. 87/2018; hereinafter the **PDPA**) and, to the extent it applies to users from the European Economic Area, with the General Data Protection Regulation (GDPR).
 
@@ -78,7 +78,7 @@ Text you type **does not go into analytics**: for search only the query length a
 
 While you are signed in, analytics events are linked to your account (user identifier and e-mail address) so that we can also look at usage per account; without signing in, events are tied to the installation only. Analytics uses no cookies (section 12).
 
-**Where installs come from.** Some of our links to the App go through an address like `saobracaj.gleb.at/go/…` (a social media post, a driving school, a flyer), so that we know which place brings users. When such a link is followed, our server records which link it was, the platform (Android, iOS, web), the browser's User-Agent and the IP address (for IPv6, only the network part of the address) and redirects you to Google Play, the App Store or the web version. When the App is then launched for the first time, the server ties the click to the installation: on Android through the click identifier Google Play hands back to the App (the install referrer); on iOS, and when an already installed App is opened, by comparing the network (IP address) and the time of the click and of the launch. The IP addresses of launches are compared, never stored; the IP address and User-Agent of a click are deleted after 48 hours. If you later sign in, the link you came through is recorded for your account, so that sign-ups and purchases can be counted per source. This data serves aggregate statistics per link only; we do not use it for advertising and do not pass it to third parties (other than the analytics events in PostHog described above).
+**Where installs come from.** Some of our links to the App go through an address like `saobracaj.app/go/…` or `saobracaj.gleb.at/go/…` (a social media post, a driving school, a flyer), so that we know which place brings users. When such a link is followed, our server records which link it was, the platform (Android, iOS, web), the browser's User-Agent and the IP address (for IPv6, only the network part of the address) and redirects you to Google Play, the App Store or the web version. When the App is then launched for the first time, the server ties the click to the installation: on Android through the click identifier Google Play hands back to the App (the install referrer); on iOS, and when an already installed App is opened, by comparing the network (IP address) and the time of the click and of the launch. The IP addresses of launches are compared, never stored; the IP address and User-Agent of a click are deleted after 48 hours. If you later sign in, the link you came through is recorded for your account, so that sign-ups and purchases can be counted per source. This data serves aggregate statistics per link only; we do not use it for advertising and do not pass it to third parties (other than the analytics events in PostHog described above).
 
 ### 3.8. Subscription and payment
 
@@ -171,7 +171,21 @@ The App is intended for people preparing for the driving exam and is not directe
 
 ## 12. Cookies and local storage (web version)
 
-The web version at <https://saobracaj.gleb.at> uses the browser's local storage (localStorage, IndexedDB) for essential functions: keeping your session, settings, local progress and the installation identifier — the App cannot work without it, and no consent is required for that. **We do not use cookies** — neither for analytics nor for advertising: analytics events (section 3.7) are sent directly to PostHog, without cookies and without third-party tracking tools.
+The web version (<https://saobracaj.app> and <https://saobracaj.gleb.at>) stores in your browser only what is needed for it to work and to remember your settings, so no consent is asked for it and the site shows no cookie banner.
+
+**The browser's local storage** (localStorage, IndexedDB) is used to keep your session, settings, local progress and the installation identifier — the App cannot work without it.
+
+**Cookies.** The site uses three first-party technical cookies:
+
+| Cookie | Value | What it is for | When it is set |
+|---|---|---|---|
+| `app` | `1` | tells the server that the App is already in use in this browser, so it opens the App straight away instead of a plain web page | when you sign in, on your first action in the App (a test started, a question answered) or when you press a button that leads into the App |
+| `lang` | `sr` or `ru` | remembers the language of the site and the App | when you choose a language, or when you open the App in the browser (the language derived from the browser's language is then remembered) |
+| `script` | `lat` or `cyr` | remembers the script Serbian text is shown in (Latin or Cyrillic) | when you choose a script |
+
+Each cookie is kept for one year from your last visit to the site. The cookies contain no identifier and no personal data: the values are the same for every user and cannot be used to tell who you are. They are not used for analytics or advertising and are not passed to third parties; the site sets no third-party cookies. Analytics events (section 3.7) are sent directly to PostHog, without cookies and without third-party tracking tools.
+
+You can delete or block cookies in your browser settings. The site will keep working, but it will not remember the language and script, and public addresses will open as plain web pages instead of the App.
 
 ## 13. Changes to this Policy
 
@@ -181,4 +195,4 @@ We may change this Policy from time to time. The current version is always publi
 
 Gleb Klimov — <info@gleb.at> — Telegram [@GlebKl](https://t.me/GlebKl)
 
-_Last updated: 29 September 2026._
+_Last updated: 10 December 2026._

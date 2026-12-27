@@ -4,7 +4,7 @@
 
 This Privacy Policy explains which personal data we collect, why we process it, whom we entrust it to, how long we keep it and what rights you have. It is drawn up in accordance with the **Serbian Personal Data Protection Act** (Zakon o zaštiti podataka o ličnosti, "Službeni glasnik RS", No. 87/2018; hereinafter the **PDPA**) and, to the extent it applies to users from the European Economic Area, with the General Data Protection Regulation (GDPR).
 
-The [Serbian version](https://docs.saobracaj.gleb.at/privacy_policy.html) is the legally binding one. This English translation is provided for convenience; a [Russian translation](https://docs.saobracaj.gleb.at/privacy_policy_ru.html) is also available.
+The [Serbian version](https://docs.saobracaj.app/privacy_policy.html) is the legally binding one. This English translation is provided for convenience; a [Russian translation](https://docs.saobracaj.app/privacy_policy_ru.html) is also available.
 
 ## 1. Controller
 
@@ -139,7 +139,7 @@ Our database and server are located in Serbia. Some processors (section 5) proce
 
 ## 8. Account deletion
 
-You can delete your account yourself: **Settings → Profile → Delete account** (confirmed with a code sent by e-mail), or by sending a request to <info@gleb.at> from the account's e-mail address. Detailed instructions: <https://docs.saobracaj.gleb.at/delete_account.html>.
+You can delete your account yourself: **Settings → Profile → Delete account** (confirmed with a code sent by e-mail), or by sending a request to <info@gleb.at> from the account's e-mail address. Detailed instructions: <https://docs.saobracaj.app/delete_account.html>.
 
 On deletion: e-mail, password, name and access rights are irreversibly anonymised; progress, lists, AI conversations, sessions, grants and device data are deleted; group memberships end (a group you founded passes to its longest-standing member or is closed); comments are replaced by a "deleted" marker; support messages remain anonymous unless you also request their removal at deletion time. Analytics data (section 3.7) is not deleted automatically — on your request we will delete it as well. Order records remain in the accounting records without any link to your identity.
 
@@ -189,7 +189,7 @@ You can delete or block cookies in your browser settings. The site will keep wor
 
 ## 13. Changes to this Policy
 
-We may change this Policy from time to time. The current version is always published at <https://docs.saobracaj.gleb.at/privacy_policy.html>, and the **complete change history — with the date and content of every change — is publicly available in the repository history**: <https://github.com/Saobracaj/public_documents/commits/main/privacy_policy.md>. We will notify you of material changes in the App or by e-mail.
+We may change this Policy from time to time. The current version is always published at <https://docs.saobracaj.app/privacy_policy.html>, and the **complete change history — with the date and content of every change — is publicly available in the repository history**: <https://github.com/Saobracaj/public_documents/commits/main/privacy_policy.md>. We will notify you of material changes in the App or by e-mail.
 
 ## 14. Contact
 

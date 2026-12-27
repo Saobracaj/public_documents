@@ -1,10 +1,10 @@
 # Terms of Use
 
-These Terms of Use (the **Terms**) govern the use of the **"Saobraćaj"** app — a trainer for the theory part of the driving licence exam in the Republic of Serbia, available as a mobile app (Android, iOS) and a web app at <https://saobracaj.gleb.at> (the **App** or the **Service**).
+These Terms of Use (the **Terms**) govern the use of the **"Saobraćaj"** app — a trainer for the theory part of the driving licence exam in the Republic of Serbia, available as a mobile app (Android, iOS) and a web app at <https://saobracaj.app> and <https://saobracaj.gleb.at> (the **App** or the **Service**).
 
 By using the App you accept these Terms. If you do not agree with them, do not use the App.
 
-The [Serbian version](https://docs.saobracaj.gleb.at/terms_of_use.html) is the legally binding one. This English translation is provided for convenience; a [Russian translation](https://docs.saobracaj.gleb.at/terms_of_use_ru.html) is also available.
+The [Serbian version](https://docs.saobracaj.app/terms_of_use.html) is the legally binding one. This English translation is provided for convenience; a [Russian translation](https://docs.saobracaj.app/terms_of_use_ru.html) is also available.
 
 ## 1. Service provider
 
@@ -15,7 +15,7 @@ Telegram: [@GlebKl](https://t.me/GlebKl)
 
 (hereinafter **we**, the **Provider**).
 
-The processing of your personal data is described in the [Privacy Policy](https://docs.saobracaj.gleb.at/privacy_policy_en.html), which forms an integral part of these Terms.
+The processing of your personal data is described in the [Privacy Policy](https://docs.saobracaj.app/privacy_policy_en.html), which forms an integral part of these Terms.
 
 ## 2. What the App is
 
@@ -30,7 +30,7 @@ The App is intended for persons aged 15 and over.
 - Most content is available **without an account**. An account is needed for progress sync, lists, groups, comments, support, the AI assistant and the subscription.
 - You can register with an e-mail address and password or with a Google/Apple account. You undertake to provide a valid e-mail address and to keep your credentials secret. You are responsible for actions performed through your account.
 - One user may have one account. The account is personal and non-transferable.
-- You can delete the account at any time (Settings → Profile → Delete account, or by request to <info@gleb.at>); instructions: <https://docs.saobracaj.gleb.at/delete_account.html>. The consequences of deletion are described in the Privacy Policy.
+- You can delete the account at any time (Settings → Profile → Delete account, or by request to <info@gleb.at>); instructions: <https://docs.saobracaj.app/delete_account.html>. The consequences of deletion are described in the Privacy Policy.
 
 ## 4. Rules of conduct
 
@@ -105,7 +105,7 @@ We may change prices and the scope of the subscription. Changes do not affect pe
 ## 8. Changes to the Terms and the Service
 
 - We develop the App continuously: features may be added, changed or discontinued. Material changes that reduce the scope of a paid subscription do not apply to the current paid period.
-- We may change these Terms. The current version is always published at <https://docs.saobracaj.gleb.at/terms_of_use.html>, and the **complete change history — with the date and content of every change — is publicly available in the repository history**: <https://github.com/Saobracaj/public_documents/commits/main/terms_of_use.md>. We will notify you of material changes in the App or by e-mail at least 15 days in advance; continued use after the changes take effect constitutes acceptance. If you disagree, you may stop using the App and delete your account; for a running paid period you retain the right to a proportionate refund if the change materially worsens your position.
+- We may change these Terms. The current version is always published at <https://docs.saobracaj.app/terms_of_use.html>, and the **complete change history — with the date and content of every change — is publicly available in the repository history**: <https://github.com/Saobracaj/public_documents/commits/main/terms_of_use.md>. We will notify you of material changes in the App or by e-mail at least 15 days in advance; continued use after the changes take effect constitutes acceptance. If you disagree, you may stop using the App and delete your account; for a running paid period you retain the right to a proportionate refund if the change materially worsens your position.
 
 ## 9. Termination
 
@@ -120,4 +120,4 @@ You may stop using the App and delete your account at any time. We may terminate
 
 Gleb Klimov — <info@gleb.at> — Telegram [@GlebKl](https://t.me/GlebKl)
 
-_Last updated: 22 September 2026._
+_Last updated: 27 December 2026._

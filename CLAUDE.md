@@ -5,7 +5,9 @@ Guidance for Claude Code / autopilot agents working in this repository.
 ## ⚠️ This repository is PUBLIC — public documents ONLY
 
 `Saobracaj/public_documents` is a **public** repository. It is published through
-GitHub Pages at <https://docs.saobracaj.gleb.at> and is visible to anyone on the
+GitHub Pages at <https://docs.saobracaj.gleb.at> (the Pages domain, compiled into
+released app builds — keep it) and <https://docs.saobracaj.app> (a proxy to it,
+the address to link to), and is visible to anyone on the
 internet — including every branch and the full git history, not just `main`.
 
 **Only public-facing content may live here**, for example:
@@ -34,7 +36,7 @@ workspace (not a public repo), or in the private repositories of the project.
 `.github/workflows/static.yml` converts every `*.md` in the repository root to
 `<name>.html` (`readme.md` → `index.html`) with `markdown-to-html-cli` and deploys
 the result to GitHub Pages. Nothing else is needed: add a markdown file, push to
-`main`, and it appears at `https://docs.saobracaj.gleb.at/<name>.html`.
+`main`, and it appears at `https://docs.saobracaj.app/<name>.html`.
 
 Conventions:
 

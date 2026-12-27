@@ -15,7 +15,7 @@
 
 **Шта се брише:** адреса е-поште, лозинка, име и права приступа се неповратно анонимизују; напредак, листе питања, AI-разговори, сесије и подаци о уређајима се бришу; чланство у групама престаје; коментари се замењују ознаком „обрисано“; поруке подршке остају анонимне, осим ако затражите њихово уклањање.  
 **Шта се задржава:** записи о наруџбинама претплате — 10 година, без везе с вашим идентитетом, у складу с рачуноводственим прописима.  
-Детаљи: [Политика приватности](https://docs.saobracaj.gleb.at/privacy_policy.html), тачка 8.
+Детаљи: [Политика приватности](https://docs.saobracaj.app/privacy_policy.html), тачка 8.
 
 ## Русский
 
@@ -30,7 +30,7 @@
 
 **Что удаляется:** e-mail, пароль, имя и права доступа необратимо обезличиваются; прогресс, списки вопросов, AI-разговоры, сессии и данные об устройствах удаляются; участие в группах прекращается; комментарии заменяются пометкой «удалено»; сообщения поддержки остаются обезличенными, если вы не попросите их удалить.  
 **Что сохраняется:** записи о заказах подписки — 10 лет, без связи с вашей личностью, согласно бухгалтерскому законодательству.  
-Подробности: [Политика конфиденциальности](https://docs.saobracaj.gleb.at/privacy_policy_ru.html), п. 8.
+Подробности: [Политика конфиденциальности](https://docs.saobracaj.app/privacy_policy_ru.html), п. 8.
 
 ## English
 
@@ -45,4 +45,4 @@ If you no longer have access to the app, send a request to <info@gleb.at> **from
 
 **What is deleted:** e-mail, password, name and access rights are irreversibly anonymised; progress, question lists, AI conversations, sessions and device data are deleted; group memberships end; comments are replaced by a "deleted" marker; support messages remain anonymous unless you ask for their removal.  
 **What is kept:** subscription order records — 10 years, with no link to your identity, as required by accounting law.  
-Details: [Privacy Policy](https://docs.saobracaj.gleb.at/privacy_policy_en.html), section 8.
+Details: [Privacy Policy](https://docs.saobracaj.app/privacy_policy_en.html), section 8.
